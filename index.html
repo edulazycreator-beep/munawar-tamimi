@@ -90,7 +90,7 @@ p{margin:0 0 1em}
 .proj .row:hover .proj-arrow,.proj .row:focus-within .proj-arrow{opacity:1;transform:translateX(0)}
 .proj-tech{margin:8px 0 0 34px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12px;letter-spacing:.05em;color:var(--muted)}
 @media (min-width:768px){
-  .proj-tech{margin:0;text-align:right;align-self:baseline}
+  .proj-tech{margin:0;text-align:right;align-self:baseline;grid-column:3;grid-row:1}
   .proj .row{display:grid;grid-template-columns:26px minmax(0,1fr) auto;column-gap:16px;align-items:baseline}
   .proj .row-desc{grid-column:2 / 3;margin-left:0}
   .proj .row-num,.proj .row-title{grid-row:1}
@@ -159,7 +159,7 @@ p{margin:0 0 1em}
 
   <section class="block" id="profil" aria-labelledby="profil-h">
     <div class="wrap split">
-      <p class="label mono" id="profil-h">Profil</p>
+      <h2 class="label mono" id="profil-h">Profil</h2>
       <div class="prose">
         <p>Dua disiplin yang biasanya dipisah — edit dan live — dikerjakan satu orang, sehingga hasilnya konsisten dari file mentah sampai siaran.</p>
         <p>Di ruang edit fokus pada ritme dan kejelasan: potongan yang tidak mengganggu, warna konsisten antar-shot, level audio terkendali. Di ruang kontrol fokus pada kesiapan: jalur kamera, audio backup, skenario cadangan bila ada yang putus di tengah acara. Ketika perangkat lunak yang ada tidak cukup, saya membangun alatnya sendiri.</p>
@@ -176,7 +176,7 @@ p{margin:0 0 1em}
 
   <section class="block" id="layanan" aria-labelledby="layanan-h">
     <div class="wrap">
-      <p class="label mono" id="layanan-h">Layanan</p>
+      <h2 class="label mono" id="layanan-h">Layanan</h2>
       <ul class="rows">
         <li>
           <div class="row">
@@ -203,6 +203,117 @@ p{margin:0 0 1em}
     </div>
   </section>
 
+  <section class="block proj" id="kerja" aria-labelledby="kerja-h">
+    <div class="wrap">
+      <h2 class="label mono" id="kerja-h">Kerja — alat yang saya bangun</h2>
+      <ul class="rows">
+        <li>
+          <div class="row">
+            <span class="row-num">01</span>
+            <h3 class="row-title">Live Core Studio <span class="proj-arrow" aria-hidden="true">→</span></h3>
+            <span class="proj-tech">C# · WPF · Workstation</span>
+            <p class="row-desc">Workstation produksi siaran untuk Windows: shell aplikasi, mesin media native, dan pengawasan proses yang otomatis restart bila engine berhenti.</p>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="row-num">02</span>
+            <h3 class="row-title">OBS Remote <span class="proj-arrow" aria-hidden="true">→</span></h3>
+            <span class="proj-tech">Kotlin · Android</span>
+            <p class="row-desc">Kontrol OBS dari ponsel lewat WebSocket: mulai dan stop rekaman, ganti scene, tanpa kembali ke laptop.</p>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="row-num">03</span>
+            <h3 class="row-title">Sony Cam Remote <span class="proj-arrow" aria-hidden="true">→</span></h3>
+            <span class="proj-tech">Kotlin · Android</span>
+            <p class="row-desc">Kendali kamera Sony dari Android lewat dua jalur: Wi-Fi Camera Remote API untuk body lama dan USB PTP untuk Alpha, FX, dan ZV generasi sekarang.</p>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="row-num">04</span>
+            <h3 class="row-title">USB Recorder <span class="proj-arrow" aria-hidden="true">→</span></h3>
+            <span class="proj-tech">Kotlin · Android</span>
+            <p class="row-desc">Perekam audio langsung dari perangkat USB ke ponsel — jalur rekaman cadangan yang ringan.</p>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="row-num">05</span>
+            <h3 class="row-title">YukLive <span class="proj-arrow" aria-hidden="true">→</span></h3>
+            <span class="proj-tech">Kotlin · Android</span>
+            <p class="row-desc">Eksperimen aplikasi siaran untuk pengguna umum; menyederhanakan alur go-live jadi beberapa langkah.</p>
+          </div>
+        </li>
+        <li>
+          <div class="row">
+            <span class="row-num">06</span>
+            <h3 class="row-title">MIX-IT <span class="proj-arrow" aria-hidden="true">→</span></h3>
+            <span class="proj-tech">C++ · Audio</span>
+            <p class="row-desc">Perkakas audio C++ untuk mengolah jalur suara sebelum masuk siaran.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="alat" aria-labelledby="alat-h">
+    <div class="wrap">
+      <h2 class="label mono" id="alat-h">Alat</h2>
+      <div class="tools">
+        <div>
+          <h3>Editing &amp; finishing</h3>
+          <ul>
+            <li>Premiere Pro <span>NLE utama</span></li>
+            <li>DaVinci Resolve <span>grading</span></li>
+            <li>After Effects <span>motion</span></li>
+            <li>Audition <span>audio</span></li>
+            <li>Photoshop <span>grafis</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Live &amp; broadcast</h3>
+          <ul>
+            <li>OBS Studio <span>encoder</span></li>
+            <li>vMix <span>switcher</span></li>
+            <li>Blackmagic ATEM <span>hardware</span></li>
+            <li>NDI <span>video over IP</span></li>
+            <li>Audio mixer &amp; capture card <span>I/O</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="cara-kerja" aria-labelledby="cara-h">
+    <div class="wrap split">
+      <h2 class="label mono" id="cara-h">Cara kerja</h2>
+      <ol class="steps">
+        <li><span class="step-num mono">1</span><h3>Brief</h3><p>Kebutuhan acara, platform tujuan, jumlah kamera, hasil yang diharapkan.</p></li>
+        <li><span class="step-num mono">2</span><h3>Uji jalur</h3><p>Simulasi penuh sehari sebelumnya: bitrate, audio, jaringan, grafis.</p></li>
+        <li><span class="step-num mono">3</span><h3>Siaran</h3><p>Operator di tempat, jalur cadangan siap, pemantauan level audio sepanjang acara.</p></li>
+        <li><span class="step-num mono">4</span><h3>Serah terima</h3><p>Rekaman mentah, hasil edit, dan file siap unggah dalam satu folder.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="kontak" aria-labelledby="kontak-h">
+    <div class="wrap">
+      <h2 class="label mono" id="kontak-h">Kontak</h2>
+      <p class="big">Punya acara atau proyek video? Mari bicara sebelum hari-H.</p>
+      <div class="prose">
+        <p>Ceritakan tanggal, jenis acara, dan perangkat yang tersedia. Saya balas dengan perkiraan kru, perangkat, dan alur kerja.</p>
+      </div>
+      <!-- GANTI EMAIL INI -->
+      <a class="mailto" href="mailto:hello@example.com">hello@example.com</a>
+      <ul class="contact-links">
+        <li><a class="linkline" href="https://github.com/edulazycreator-beep">GitHub — edulazycreator-beep</a></li>
+        <li><a class="linkline" href="#main">Kembali ke atas</a></li>
+      </ul>
+    </div>
+  </section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
